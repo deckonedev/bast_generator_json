@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lampiran BAST Generator - Modern Web App</title>
+  <!-- Google Fonts: Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="theme-dark">
+
+  <!-- App Wrapper -->
+  <div class="app-wrapper" id="app-wrapper">
+    
+    <!-- Collapsible Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="brand">
+          <img src="logo.png" alt="Logo SMAN 1 Purbolinggo" class="brand-logo-img">
+          <span class="brand-text">BAST Pro</span>
+        </div>
+        <button class="btn-icon sidebar-toggle-in" id="toggle-sidebar-in" title="Sembunyikan Panel">
+          <i data-lucide="chevron-left"></i>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-label">MENU UTAMA</div>
+        <a href="#" class="nav-item active" data-view="dashboard">
+          <i data-lucide="layout-dashboard"></i>
+          <span class="nav-text">DASHBOARD</span>
+        </a>
+        <a href="#" class="nav-item" data-view="input">
+          <i data-lucide="plus-circle"></i>
+          <span class="nav-text">INPUT BARANG</span>
+        </a>
+        <a href="#" class="nav-item" data-view="cetak">
+          <i data-lucide="printer"></i>
+          <span class="nav-text">CETAK</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="nav-label">MANAJEMEN DATA</div>
+        <button class="btn-secondary full-width btn-sm mb-2" id="btn-backup">
+          <i data-lucide="download"></i> <span class="nav-text">Backup JSON</span>
+        </button>
+        <label class="btn-outline full-width btn-sm cursor-pointer" for="file-restore">
+          <i data-lucide="upload"></i> <span class="nav-text">Restore JSON</span>
+          <input type="file" id="file-restore" accept=".json" class="hidden">
+        </label>
+        <div class="sidebar-info nav-text mt-3">
+          <small>Versi 1.0.0 &bull; Node.js App</small>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="main-container">
+      
+      <!-- Top Navbar -->
+      <header class="top-navbar">
+        <div class="navbar-left">
+          <button class="btn-icon sidebar-toggle-out" id="toggle-sidebar-out" title="Sembunyikan Panel">
+            <i data-lucide="panel-left-close"></i>
+          </button>
+          <h1 class="page-title" id="page-title">Dashboard</h1>
+        </div>
+        
+        <div class="navbar-right">
+          <button class="btn-icon theme-toggle" id="theme-toggle" title="Ganti Tema Gelap/Terang">
+            <i data-lucide="sun" id="theme-icon"></i>
+          </button>
+        </div>
+      </header>
+
+      <!-- Content Views -->
+      <main class="content-body">
+        
+        <!-- ==================== VIEW 1: DASHBOARD ==================== -->
+        <section class="view-section active" id="view-dashboard">
+          <!-- Stats Cards -->
+          <div class="stats-grid">
+            <div class="stat-card gradient-primary">
+              <div class="stat-icon"><i data-lucide="file-text"></i></div>
+              <div class="stat-info">
+                <span class="stat-label">Total Dokumen BAST</span>
+                <h3 class="stat-value" id="stat-total-bast">0</h3>
+              </div>
+            </div>
+            <div class="stat-card gradient-success">
+              <div class="stat-icon"><i data-lucide="package"></i></div>
+              <div class="stat-info">
+                <span class="stat-label">Total Item Barang</span>
+                <h3 class="stat-value" id="stat-total-items">0</h3>
+              </div>
+            </div>
+            <div class="stat-card gradient-accent">
+              <div class="stat-icon"><i data-lucide="image"></i></div>
+              <div class="stat-info">
+                <span class="stat-label">Total Lampiran Foto</span>
+                <h3 class="stat-value" id="stat-total-photos">0</h3>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Actions & Recent List -->
+          <div class="dashboard-header mt-6">
+            <h2 class="section-title">Dokumen BAST Terbaru</h2>
+            <button class="btn-primary" id="btn-goto-input">
+              <i data-lucide="plus"></i> Buat Lampiran BAST Baru
+            </button>
+          </div>
+
+          <div class="bast-cards-grid" id="bast-list-container">
+            <!-- Will be populated dynamically -->
+            <div class="empty-state">Memuat data dari server...</div>
+          </div>
+        </section>
+
+        <!-- ==================== VIEW 2: INPUT BARANG ==================== -->
+        <section class="view-section" id="view-input">
+          <div class="grid-layout-input">
+            <!-- Form Card -->
+            <div class="card glass-card form-card">
+              <div class="card-header">
+                <h2 class="card-title" id="form-heading"><i data-lucide="file-plus"></i> Buat Dokumen Lampiran BAST</h2>
+                <button class="btn-sm btn-outline hidden" id="btn-cancel-edit"><i data-lucide="x"></i> Batal Edit</button>
+              </div>
+
+              <form id="bast-form">
+                <input type="hidden" id="edit-bast-id">
+
+                <!-- Section A: Judul & Informasi Dokumen -->
+                <div class="form-section">
+                  <div class="section-header-flex mb-3">
+                    <h3 class="form-section-title mb-0">1. Judul & Informasi Dokumen</h3>
+                    <label class="section-toggle-label" title="Jika dicentang, informasi ini aktif dan akan ikut dicetak di bagian atas dokumen">
+                      <input type="checkbox" id="check-show-header" checked>
+                      <span class="toggle-box"><i data-lucide="check"></i></span>
+                      <span class="toggle-text">Gunakan & Tampilkan Saat Dicetak</span>
+                    </label>
+                  </div>
+                  
+                  <div id="wrapper-section-header" class="section-content-wrapper">
+                    <div class="form-group">
+                      <label for="input-judul">Judul Dokumen (Judul Di Atas Tabel) <span class="text-danger">*</span></label>
+                      <input type="text" id="input-judul" class="form-control" placeholder="Contoh: Lampiran BAST Pengadaan & Pemasangan Perangkat Komputer" required>
+                    </div>
+
+                    <div class="form-row">
+                      <div class="form-group col-6">
+                        <label for="input-nomor">Nomor BAST</label>
+                        <input type="text" id="input-nomor" class="form-control" placeholder="Contoh: BAST/001/VII/2026">
+                      </div>
+                      <div class="form-group col-6">
+                        <label for="input-tanggal">Tanggal Serah Terima <span class="text-danger">*</span></label>
+                        <input type="date" id="input-tanggal" class="form-control" required>
+                      </div>
+                    </div>
+
+                    <div class="form-group mb-0">
+                      <label for="input-keterangan">Keterangan / Catatan Tambahan</label>
+                      <textarea id="input-keterangan" class="form-control" rows="2" placeholder="Catatan opsional mengenai spesifikasi atau kondisi barang"></textarea>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Section B: Informasi Tanda Tangan (Format Akhir Dokumen) -->
+                <div class="form-section mt-6">
+                  <div class="section-header-flex mb-2">
+                    <h3 class="form-section-title mb-0">2. Format TTD Bagian Akhir Dokumen (Serah Terima)</h3>
+                    <label class="section-toggle-label" title="Jika dicentang, kolom tanda tangan aktif dan akan ikut dicetak di akhir dokumen">
+                      <input type="checkbox" id="check-show-ttd" checked>
+                      <span class="toggle-box"><i data-lucide="check"></i></span>
+                      <span class="toggle-text">Gunakan & Tampilkan Saat Dicetak</span>
+                    </label>
+                  </div>
+                  <p class="section-desc">Atur teks kolom tanda tangan untuk Pihak Pertama dan Pihak Kedua sesuai contoh format resmi.</p>
+
+                  <div id="wrapper-section-ttd" class="section-content-wrapper">
+                    <div class="ttd-grid-inputs">
+                      <!-- PIHAK PERTAMA -->
+                      <div class="ttd-box-input card glass-card p-4">
+                        <h4 class="text-accent mb-3"><i data-lucide="user-check"></i> Kolom Kiri: Pihak Pertama</h4>
+                        <div class="form-group">
+                          <label>Judul Kolom</label>
+                          <input type="text" id="input-pihak1-judul" class="form-control" value="PIHAK PERTAMA" placeholder="PIHAK PERTAMA">
+                        </div>
+                        <div class="form-group">
+                          <label>Sub-judul / Tindakan</label>
+                          <input type="text" id="input-pihak1-sub" class="form-control" value="Yang Menyerahkan," placeholder="Yang Menyerahkan,">
+                        </div>
+                        <div class="form-group">
+                          <label>Jabatan / Instansi (Bisa multi-baris)</label>
+                          <textarea id="input-pihak1-jabatan" class="form-control" rows="2" placeholder="Contoh: Kepala SMAN 1 Purbolinggo">Kepala SMAN 1 Purbolinggo</textarea>
+                        </div>
+                        <div class="form-group">
+                          <label>Nama Terang</label>
+                          <input type="text" id="input-pihak1-nama" class="form-control" placeholder="Contoh: Yunanto Putro, S. Pd., M. M. Pd." value="Yunanto Putro, S. Pd., M. M. Pd.">
+                        </div>
+                        <div class="form-group">
+                          <label>NIP / ID</label>
+                          <input type="text" id="input-pihak1-nip" class="form-control" placeholder="Contoh: NIP 19690226 199802 1 001" value="NIP 19690226 199802 1 001">
+                        </div>
+                        <div class="form-group mb-0">
+                          <label>Link / Browse Foto TTD Digital (Opsional)</label>
+                          <div class="foto-input-action-row">
+                            <input type="text" id="input-pihak1-ttdurl" class="form-control" placeholder="https://... atau klik Browse">
+                            <button type="button" class="btn-secondary btn-browse-ttd" data-target="input-pihak1-ttdurl">
+                              <i data-lucide="folder-open"></i> Browse
+                            </button>
+                            <input type="file" id="file-pihak1-ttd" class="hidden" accept="image/*">
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- PIHAK KEDUA -->
+                      <div class="ttd-box-input card glass-card p-4">
+                        <h4 class="text-accent mb-3"><i data-lucide="user-check"></i> Kolom Kanan: Pihak Kedua</h4>
+                        <div class="form-group">
+                          <label>Judul Kolom</label>
+                          <input type="text" id="input-pihak2-judul" class="form-control" value="PIHAK KEDUA" placeholder="PIHAK KEDUA">
+                        </div>
+                        <div class="form-group">
+                          <label>Sub-judul / Tindakan</label>
+                          <input type="text" id="input-pihak2-sub" class="form-control" value="Yang Menerima," placeholder="Yang Menerima,">
+                        </div>
+                        <div class="form-group">
+                          <label>Jabatan / Instansi (Bisa multi-baris)</label>
+                          <textarea id="input-pihak2-jabatan" class="form-control" rows="3" placeholder="Contoh: a/n Kepala Dinas Pendidikan...&#10;Provinsi Lampung">a/n Kepala Dinas Pendidikan Dan Kebudayaan
+Provinsi Lampung
+Kepala Bidang Pembinaan SMA</textarea>
+                        </div>
+                        <div class="form-group">
+                          <label>Nama Terang</label>
+                          <input type="text" id="input-pihak2-nama" class="form-control" placeholder="Contoh: Azah Rawan Sangun, S.Psi." value="Azah Rawan Sangun, S.Psi.">
+                        </div>
+                        <div class="form-group">
+                          <label>NIP / ID</label>
+                          <input type="text" id="input-pihak2-nip" class="form-control" placeholder="Contoh: NIP 19801003 201101 1 003" value="NIP 19801003 201101 1 003">
+                        </div>
+                        <div class="form-group mb-0">
+                          <label>Link / Browse Foto TTD Digital (Opsional)</label>
+                          <div class="foto-input-action-row">
+                            <input type="text" id="input-pihak2-ttdurl" class="form-control" placeholder="https://... atau klik Browse">
+                            <button type="button" class="btn-secondary btn-browse-ttd" data-target="input-pihak2-ttdurl">
+                              <i data-lucide="folder-open"></i> Browse
+                            </button>
+                            <input type="file" id="file-pihak2-ttd" class="hidden" accept="image/*">
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Section C: Daftar Barang & Foto Dinamis -->
+                <div class="form-section mt-6">
+                  <div class="section-header-flex">
+                    <h3 class="form-section-title mb-0">3. Daftar Barang & Foto Lampiran</h3>
+                    <button type="button" class="btn-secondary btn-sm" id="btn-add-item">
+                      <i data-lucide="plus"></i> Tambah Barang
+                    </button>
+                  </div>
+                  <p class="section-desc">Pilih jumlah foto pada tiap barang untuk memunculkan kolom input URL/sumber foto secara dinamis.</p>
+
+                  <div id="items-container" class="items-container">
+                    <!-- Dynamic Items will be rendered here -->
+                  </div>
+
+                  <!-- Quick Add Button at the bottom for long lists (50+ items) -->
+                  <div class="mt-4 text-center">
+                    <button type="button" class="btn-outline full-width py-3" id="btn-add-item-bottom" style="border-style: dashed;">
+                      <i data-lucide="plus-circle"></i> + Tambah Barang Selanjutnya (Barang #<span id="next-item-num">2</span>)
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Form Submit Actions -->
+                <div class="form-actions mt-6">
+                  <button type="reset" class="btn-outline" id="btn-reset-form">Reset</button>
+                  <button type="submit" class="btn-primary btn-lg">
+                    <i data-lucide="save"></i> Simpan Dokumen BAST
+                  </button>
+                </div>
+              </form>
+            </div>
+
+            <!-- List of Existing BAST Documents to Edit/Delete -->
+            <div class="card glass-card existing-list-card">
+              <div class="card-header">
+                <h2 class="card-title"><i data-lucide="list"></i> Dokumen Tersimpan</h2>
+              </div>
+              <div class="existing-bast-list" id="existing-bast-list">
+                <!-- Populated dynamically -->
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== VIEW 3: CETAK ==================== -->
+        <section class="view-section" id="view-cetak">
+          <!-- Print Controller Banner -->
+          <div class="card glass-card print-controls-card no-print">
+            <div class="print-controls-flex">
+              <div class="select-group">
+                <label for="select-bast-print"><i data-lucide="file-check"></i> Pilih Dokumen BAST untuk Dicetak:</label>
+                <select id="select-bast-print" class="form-control print-select">
+                  <option value="">-- Pilih Dokumen --</option>
+                </select>
+              </div>
+              <div class="print-actions">
+                <button class="btn-primary btn-print-trigger" id="btn-print-now">
+                  <i data-lucide="printer"></i> Cetak Dokumen / Simpan PDF
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Print Preview Area (Formal Document Styling) -->
+          <div class="print-preview-container" id="print-preview-container">
+            <div class="empty-state no-print">Silakan pilih dokumen BAST pada dropdown di atas untuk melihat pratinjau cetak.</div>
+            
+            <!-- Formal Print Document (Rendered Dynamically) -->
+            <div class="print-document hidden" id="print-document-content">
+              <!-- Content injected via JavaScript -->
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Notification Toast -->
+  <div class="toast" id="toast-message">
+    <span id="toast-text">Pesan pemberitahuan</span>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

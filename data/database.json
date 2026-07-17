@@ -1,0 +1,590 @@
+{
+  "basts": [
+    {
+      "id": "bast-1784220137455",
+      "createdAt": "2026-07-16T16:42:17.455Z",
+      "judul": "LAMPIRAN BAST BELANJA BUKU DAN ASSET LAINNYA",
+      "nomor": "400.3.8.7/420/485/15/V.01/SMAN.1-PBL/2026",
+      "tanggal": "2026-06-30",
+      "pihakPertama": "Yunanto Putro, S. Pd., M. M. Pd.",
+      "pihakKedua": "Azah Rawan Sangun, S.Psi.",
+      "keterangan": "DANA BOSNAS 2026",
+      "ttdPihak1": {
+        "judul": "PIHAK PERTAMA",
+        "sub": "Yang Menyerahkan,",
+        "jabatan": "Kepala SMAN 1 Purbolinggo",
+        "nama": "Yunanto Putro, S. Pd., M. M. Pd.",
+        "nip": "NIP 19690226 199802 1 001",
+        "ttdUrl": ""
+      },
+      "ttdPihak2": {
+        "judul": "PIHAK KEDUA",
+        "sub": "Yang Menerima,",
+        "jabatan": "a/n Kepala Dinas Pendidikan Dan Kebudayaan\nProvinsi Lampung\nKepala Bidang Pembinaan SMA",
+        "nama": "Azah Rawan Sangun, S.Psi.",
+        "nip": "NIP 19801003 201101 1 003",
+        "ttdUrl": ""
+      },
+      "showHeader": true,
+      "showTtd": false,
+      "items": [
+        {
+          "id": "item-1784219589706-778",
+          "namaBarang": "MATEMATIKA ( umum ) SMA / SMK KELAS 12",
+          "jumlahFoto": 2,
+          "fotos": [
+            "/uploads/img-1784251617213-922180136.jpg",
+            "/uploads/img-1784251626707-408953219.jpg"
+          ]
+        },
+        {
+          "id": "item-1784219935836-241",
+          "namaBarang": "MATEMATIKA ( umum ) SMA / SMK KELAS 11",
+          "jumlahFoto": 2,
+          "fotos": [
+            "/uploads/img-1784251662226-980600059.jpg",
+            "/uploads/img-1784251668281-772812288.jpg"
+          ]
+        },
+        {
+          "id": "item-1784219965600-832",
+          "namaBarang": "BIOLOGI SMA KELAS 12",
+          "jumlahFoto": 2,
+          "fotos": [
+            "/uploads/img-1784251690734-367657826.jpg",
+            "/uploads/img-1784251695425-729282872.jpg"
+          ]
+        },
+        {
+          "id": "item-1784219973989-169",
+          "namaBarang": "PRAKARYA (REKAYASA) SISWA SMA / SMK KELAS 10",
+          "jumlahFoto": 2,
+          "fotos": [
+            "/uploads/img-1784251719058-378034534.jpg",
+            "/uploads/img-1784251730661-19208773.jpg"
+          ]
+        },
+        {
+          "id": "item-1784219983164-257",
+          "namaBarang": "PRAKARYA (KERAJINAN) SISWA SMA / SMK KELAS 10",
+          "jumlahFoto": 2,
+          "fotos": [
+            "/uploads/img-1784251747337-643906802.jpg",
+            "/uploads/img-1784251759707-502265588.jpg"
+          ]
+        },
+        {
+          "id": "item-1784219991926-123",
+          "namaBarang": "PRAKARYA (PENGOLAHAN) SISWA SMA / SMK KELAS 10",
+          "jumlahFoto": 2,
+          "fotos": [
+            "/uploads/img-1784251818312-952285986.jpg",
+            "/uploads/img-1784251824506-903001974.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220184596-532",
+          "namaBarang": "PRAKARYA (BUDIDAYA) SISWA SMA / SMK KELAS 10",
+          "jumlahFoto": 2,
+          "fotos": [
+            "/uploads/img-1784251843580-220278165.jpg",
+            "/uploads/img-1784251851157-242305264.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220194244-997",
+          "namaBarang": "MATEMATIKA ( umum ) SMA / SMK KELAS 10",
+          "jumlahFoto": 2,
+          "fotos": [
+            "/uploads/img-1784251876245-329969206.jpg",
+            "/uploads/img-1784251890093-536842690.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220223974-860",
+          "namaBarang": "NIHONGO KIRAKIRA KLS XII SMT 2",
+          "jumlahFoto": 2,
+          "fotos": [
+            "/uploads/img-1784251921307-795291911.jpg",
+            "/uploads/img-1784251948813-446039699.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220243027-778",
+          "namaBarang": "NIHONGO KIRAKIRA KLS XII SMT 1",
+          "jumlahFoto": 2,
+          "fotos": [
+            "/uploads/img-1784252007036-589849017.jpg",
+            "/uploads/img-1784252034563-964134822.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220278571-958",
+          "namaBarang": "NIHONGO KIRAKIRA KLS XI SMT 2",
+          "jumlahFoto": 2,
+          "fotos": [
+            "/uploads/img-1784252045345-317426466.jpg",
+            "/uploads/img-1784252065721-995846671.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220303615-228",
+          "namaBarang": "NIHONGO KIRAKIRA KLS XI SMT 1",
+          "jumlahFoto": 2,
+          "fotos": [
+            "/uploads/img-1784252100477-448021396.jpg",
+            "/uploads/img-1784252501686-417256773.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220331543-908",
+          "namaBarang": "SEJARAH SMA KELAS XII",
+          "jumlahFoto": 2,
+          "fotos": [
+            "/uploads/img-1784252195445-390444370.jpg",
+            "/uploads/img-1784252198842-257598751.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220352297-400",
+          "namaBarang": "SEJARAH SMA KELAS XI",
+          "jumlahFoto": 2,
+          "fotos": [
+            "/uploads/img-1784252211202-680463141.jpg",
+            "/uploads/img-1784252222066-272959550.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-0",
+          "namaBarang": "Pendidikan Pancasila SMA 3 DL",
+          "jumlahFoto": 3,
+          "fotos": [
+            "/uploads/img-1784242794763-546919436.jpg",
+            "/uploads/img-1784242803683-93059400.jpg",
+            "/uploads/img-1784242834623-841169870.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-1",
+          "namaBarang": "Geografi SMA Kelas XI DL",
+          "jumlahFoto": 4,
+          "fotos": [
+            "/uploads/img-1784242749648-35606745.jpg",
+            "/uploads/img-1784242758249-994806668.jpg",
+            "/uploads/img-1784242764345-23764484.jpg",
+            "/uploads/img-1784242773721-281861030.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-2",
+          "namaBarang": "IPS Geografi SMA Kelas X DL",
+          "jumlahFoto": 2,
+          "fotos": [
+            "/uploads/img-1784243065004-851828945.jpg",
+            "/uploads/img-1784243074720-292835865.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-3",
+          "namaBarang": "Informatika SMA 1 DL",
+          "jumlahFoto": 4,
+          "fotos": [
+            "/uploads/img-1784242641092-949514829.jpg",
+            "/uploads/img-1784242649011-158339638.jpg",
+            "/uploads/img-1784242706475-862702787.jpg",
+            "/uploads/img-1784242695660-824377421.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-4",
+          "namaBarang": "Geografi SMA Kelas XII DL",
+          "jumlahFoto": 4,
+          "fotos": [
+            "/uploads/img-1784242548859-73175155.jpg",
+            "/uploads/img-1784242559200-274926086.jpg",
+            "/uploads/img-1784242567528-749734750.jpg",
+            "/uploads/img-1784242574200-988226059.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-5",
+          "namaBarang": "PAI SMA 3 DL",
+          "jumlahFoto": 4,
+          "fotos": [
+            "/uploads/img-1784242474140-698398843.jpg",
+            "/uploads/img-1784242482620-272600250.jpg",
+            "/uploads/img-1784242490424-867144128.jpg",
+            "/uploads/img-1784242497149-494110453.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-6",
+          "namaBarang": "PAI SMA 2 DL",
+          "jumlahFoto": 4,
+          "fotos": [
+            "/uploads/img-1784242417449-126821885.jpg",
+            "/uploads/img-1784242425359-763620816.jpg",
+            "/uploads/img-1784242435271-975043078.jpg",
+            "/uploads/img-1784242442759-330818824.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-7",
+          "namaBarang": "Ekonomi SMA Kelas XI DL",
+          "jumlahFoto": 4,
+          "fotos": [
+            "/uploads/img-1784242332549-665193057.jpg",
+            "/uploads/img-1784242367360-676853509.jpg",
+            "/uploads/img-1784242376363-201734091.jpg",
+            "/uploads/img-1784242383473-2721383.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-8",
+          "namaBarang": "IPS Ekonomi SMA Kelas X DL",
+          "jumlahFoto": 4,
+          "fotos": [
+            "/uploads/img-1784242205055-722921352.jpg",
+            "/uploads/img-1784242235104-51001007.jpg",
+            "/uploads/img-1784242248462-641829260.jpg",
+            "/uploads/img-1784242256845-772779038.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-9",
+          "namaBarang": "PAI SMA 1 DL",
+          "jumlahFoto": 4,
+          "fotos": [
+            "/uploads/img-1784242135875-48445280.jpg",
+            "/uploads/img-1784242144778-613091823.jpg",
+            "/uploads/img-1784242152826-671848086.jpg",
+            "/uploads/img-1784242160175-779361837.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-10",
+          "namaBarang": "Ekonomi SMA Kelas XII DL",
+          "jumlahFoto": 4,
+          "fotos": [
+            "/uploads/img-1784242010509-616909627.jpg",
+            "/uploads/img-1784242032162-215482619.jpg",
+            "/uploads/img-1784242039695-77651825.jpg",
+            "/uploads/img-1784242055149-410403765.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-11",
+          "namaBarang": "1700 PLUS BANK SOAL MATEMATIKA WAJIB SMA X,XI,XII",
+          "jumlahFoto": 2,
+          "fotos": [
+            "/uploads/img-1784252803715-363149339.jpg",
+            "/uploads/img-1784252814064-116217157.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-12",
+          "namaBarang": "Konstatera",
+          "jumlahFoto": 3,
+          "fotos": [
+            "/uploads/img-1784241775551-179168927.jpg",
+            "/uploads/img-1784241780721-26708087.jpg",
+            "/uploads/img-1784241789449-576406565.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-13",
+          "namaBarang": "Espresso",
+          "jumlahFoto": 3,
+          "fotos": [
+            "/uploads/img-1784241749653-400246098.jpg",
+            "/uploads/img-1784241759152-306297845.jpg",
+            "/uploads/img-1784241763398-530568324.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-14",
+          "namaBarang": "Peradaban",
+          "jumlahFoto": 3,
+          "fotos": [
+            "/uploads/img-1784241729171-142895077.jpg",
+            "/uploads/img-1784241735087-365347050.jpg",
+            "/uploads/img-1784241740670-649816498.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-15",
+          "namaBarang": "Arum Wangi",
+          "jumlahFoto": 3,
+          "fotos": [
+            "/uploads/img-1784241707109-274750157.jpg",
+            "/uploads/img-1784241712660-641144859.jpg",
+            "/uploads/img-1784241717613-287580451.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-16",
+          "namaBarang": "Bunyi Sembunyi",
+          "jumlahFoto": 3,
+          "fotos": [
+            "/uploads/img-1784241685115-339772333.jpg",
+            "/uploads/img-1784241689845-104639002.jpg",
+            "/uploads/img-1784241695904-6217754.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-17",
+          "namaBarang": "Suntik Mitos",
+          "jumlahFoto": 3,
+          "fotos": [
+            "/uploads/img-1784241663905-317402223.jpg",
+            "/uploads/img-1784241667954-383344261.jpg",
+            "/uploads/img-1784241672294-866132609.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-18",
+          "namaBarang": "Tarik Bambang",
+          "jumlahFoto": 3,
+          "fotos": [
+            "/uploads/img-1784241638655-470132645.jpg",
+            "/uploads/img-1784241644003-39774487.jpg",
+            "/uploads/img-1784241648925-560286401.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-19",
+          "namaBarang": "Telik Sandi",
+          "jumlahFoto": 3,
+          "fotos": [
+            "/uploads/img-1784241611624-951993640.jpg",
+            "/uploads/img-1784241619244-932661666.jpg",
+            "/uploads/img-1784241624633-882496951.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-20",
+          "namaBarang": "Altitudo",
+          "jumlahFoto": 3,
+          "fotos": [
+            "/uploads/img-1784241591366-493649147.jpg",
+            "/uploads/img-1784241595278-503032109.jpg",
+            "/uploads/img-1784241599723-26042458.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-21",
+          "namaBarang": "Dig",
+          "jumlahFoto": 3,
+          "fotos": [
+            "/uploads/img-1784241565643-599528380.jpg",
+            "/uploads/img-1784241571064-513041512.jpg",
+            "/uploads/img-1784241576660-821013901.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-22",
+          "namaBarang": "Arah Langkah",
+          "jumlahFoto": 3,
+          "fotos": [
+            "/uploads/img-1784241543586-250572379.jpg",
+            "/uploads/img-1784241548770-198201956.jpg",
+            "/uploads/img-1784241554539-231073771.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-23",
+          "namaBarang": "Batas Ilusi",
+          "jumlahFoto": 3,
+          "fotos": [
+            "/uploads/img-1784241499398-445851158.jpg",
+            "/uploads/img-1784241503867-68822878.jpg",
+            "/uploads/img-1784241508800-201172151.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-24",
+          "namaBarang": "Sayup",
+          "jumlahFoto": 3,
+          "fotos": [
+            "/uploads/img-1784241426927-124825853.jpg",
+            "/uploads/img-1784241431882-633738709.jpg",
+            "/uploads/img-1784241438578-277740476.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-25",
+          "namaBarang": "Padang Lumpuh",
+          "jumlahFoto": 3,
+          "fotos": [
+            "/uploads/img-1784241406729-734955276.jpg",
+            "/uploads/img-1784241412307-116688539.jpg",
+            "/uploads/img-1784241418074-155393663.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-26",
+          "namaBarang": "Maison Harapan",
+          "jumlahFoto": 3,
+          "fotos": [
+            "/uploads/img-1784241383633-940131506.jpg",
+            "/uploads/img-1784241388925-756056851.jpg",
+            "/uploads/img-1784241394124-783415315.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-27",
+          "namaBarang": "Aksara",
+          "jumlahFoto": 3,
+          "fotos": [
+            "/uploads/migrated-item-1784241064937-300069389.jpg",
+            "/uploads/migrated-item-1784241064938-225143906.jpg",
+            "/uploads/migrated-item-1784241064939-276851201.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-28",
+          "namaBarang": "Atramentum",
+          "jumlahFoto": 3,
+          "fotos": [
+            "/uploads/migrated-item-1784241064940-382042661.jpg",
+            "/uploads/migrated-item-1784241064940-508555728.jpg",
+            "/uploads/migrated-item-1784241064941-561114004.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-29",
+          "namaBarang": "Rumah Biru",
+          "jumlahFoto": 3,
+          "fotos": [
+            "/uploads/migrated-item-1784241064958-123620161.jpg",
+            "/uploads/migrated-item-1784241064978-190804795.jpg",
+            "/uploads/migrated-item-1784241064986-561090067.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-30",
+          "namaBarang": "Lectura",
+          "jumlahFoto": 3,
+          "fotos": [
+            "/uploads/migrated-item-1784241065001-233545961.jpg",
+            "/uploads/migrated-item-1784241065025-868533184.jpg",
+            "/uploads/migrated-item-1784241065041-178532098.jpg"
+          ]
+        },
+        {
+          "id": "item-1784220630945-31",
+          "namaBarang": "Amor Fati",
+          "jumlahFoto": 3,
+          "fotos": [
+            "/uploads/migrated-item-1784241065046-954454306.jpg",
+            "/uploads/migrated-item-1784241065071-892619877.jpg",
+            "/uploads/migrated-item-1784241065077-765280584.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bast-1784213103975",
+      "createdAt": "2026-07-16T14:45:03.975Z",
+      "judul": "LAMPIRAN BAST BELANJA PERALATAN DAN MESIN",
+      "nomor": "400.3.8.7/420/485/15/V.01/SMAN.1-PBL/2026",
+      "tanggal": "2026-06-30",
+      "pihakPertama": "Yunanto Putro, S. Pd., M. M. Pd.",
+      "pihakKedua": "Azah Rawan Sangun, S.Psi.",
+      "keterangan": "DANA BOSNAS TA 2025",
+      "ttdPihak1": {
+        "judul": "PIHAK PERTAMA",
+        "sub": "Yang Menyerahkan,",
+        "jabatan": "Kepala SMAN 1 Purbolinggo",
+        "nama": "Yunanto Putro, S. Pd., M. M. Pd.",
+        "nip": "NIP 19690226 199802 1 001",
+        "ttdUrl": ""
+      },
+      "ttdPihak2": {
+        "judul": "PIHAK KEDUA",
+        "sub": "Yang Menerima,",
+        "jabatan": "a/n Kepala Dinas Pendidikan Dan Kebudayaan\nProvinsi Lampung\nKepala Bidang Pembinaan SMA",
+        "nama": "Azah Rawan Sangun, S.Psi.",
+        "nip": "NIP 19801003 201101 1 003",
+        "ttdUrl": ""
+      },
+      "showHeader": true,
+      "showTtd": false,
+      "items": [
+        {
+          "id": "item-1784211824781-922",
+          "namaBarang": "Mesin Absensi RFID CAHRIS CHR-002",
+          "jumlahFoto": 2,
+          "fotos": [
+            "/uploads/migrated-item-1784241065079-692473839.jpg",
+            "/uploads/migrated-item-1784241065080-524255032.jpg"
+          ]
+        },
+        {
+          "id": "item-1784212261662-843",
+          "namaBarang": "Kursi Rapat Cheetos ARCH TOP",
+          "jumlahFoto": 1,
+          "fotos": [
+            "/uploads/migrated-item-1784241065081-540533035.jpg"
+          ]
+        },
+        {
+          "id": "item-1784212282812-599",
+          "namaBarang": "Meja Rapat Lokal 1 Biro",
+          "jumlahFoto": 1,
+          "fotos": [
+            "/uploads/migrated-item-1784241065081-767013047.jpg"
+          ]
+        },
+        {
+          "id": "item-1784212304605-79",
+          "namaBarang": "Kamera Sony A6400",
+          "jumlahFoto": 1,
+          "fotos": [
+            "/uploads/migrated-item-1784241065084-559184880.jpg"
+          ]
+        },
+        {
+          "id": "item-1784212398809-353",
+          "namaBarang": "Printer\tEpson L121",
+          "jumlahFoto": 1,
+          "fotos": [
+            "/uploads/migrated-item-1784241065085-31953128.jpg"
+          ]
+        },
+        {
+          "id": "item-1784212424241-481",
+          "namaBarang": "Speaker JK Accoustic JS-450",
+          "jumlahFoto": 1,
+          "fotos": [
+            "/uploads/migrated-item-1784241065086-456245536.jpg"
+          ]
+        },
+        {
+          "id": "item-1784212449687-13",
+          "namaBarang": "Mixer ASHLEY\tPX 6 Chanel",
+          "jumlahFoto": 1,
+          "fotos": [
+            "/uploads/migrated-item-1784241065086-482004646.jpg"
+          ]
+        },
+        {
+          "id": "item-1784212471321-210",
+          "namaBarang": "AC Split 1 PK Sharp AU-A9BEY2",
+          "jumlahFoto": 1,
+          "fotos": [
+            "/uploads/migrated-item-1784241065087-762197498.jpg"
+          ]
+        },
+        {
+          "id": "item-1784212940874-301",
+          "namaBarang": "Kipas Angin Maspion PW-501W",
+          "jumlahFoto": 1,
+          "fotos": [
+            "/uploads/migrated-item-1784241065088-287248534.jpg"
+          ]
+        }
+      ]
+    }
+  ]
+}
